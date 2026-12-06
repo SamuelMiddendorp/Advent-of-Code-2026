@@ -1,16 +1,25 @@
 function main()
     # We want to try every possible code 
-    options = ["a", "b", "c", "d", "e", "f"]
+    options = ["a", "b", "c", "d", "e"]
 
     # our pin is 3 long
-    pinLength = 3
 
     # How to define all the combinations for a length of 3
-    codes = makeCodes([], pinLength, options, [])
+    #codes = makeCodes([], pinLength, options, [])
+    results = evaluate(options)
 
-    println(codes)
+    #println(codes)
 end
 
+function evaluate(commands)
+    queue = ["0"]
+end
+function run(program)
+    if length(program) > 4
+        return ("20", true)
+    end
+    return ("20", false)
+end
 function makeCodes(code, depth, options, codes)
     if length(code) == depth
         push!(codes, code)
